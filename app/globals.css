@@ -28,11 +28,13 @@ html {
   scroll-behavior: smooth;
   background-color: var(--bg-color);
   color: var(--text-main);
+  overflow-x: hidden;
 }
 
 body {
   background-color: var(--bg-color);
   color: var(--text-main);
+  overflow-x: hidden;
 }
 
 /* Custom scrollbar */

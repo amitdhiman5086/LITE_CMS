@@ -105,7 +105,7 @@ export default function Gallery({ gallery }: GalleryProps) {
         >
           <button
             onClick={() => setSelectedImage(null)}
-            className="absolute top-6 right-6 w-10 h-10 rounded-full glass flex items-center justify-center text-white hover:bg-white/20 transition-all"
+            className="absolute top-6 right-6 w-10 h-10 rounded-full glass flex items-center justify-center text-black hover:bg-white/20 transition-all"
           >
             ✕
           </button>

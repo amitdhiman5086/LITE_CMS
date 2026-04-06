@@ -30,8 +30,8 @@ export default function Navbar({ brandName, brandLogo }: NavbarProps) {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-        isScrolled
+      className={`fixed top-0 left-0 right-0 w-full z-50 transition-all duration-500 ${
+        isScrolled || isMobileMenuOpen
           ? "glass shadow-lg shadow-primary/10 py-3"
           : "bg-transparent py-5"
       }`}

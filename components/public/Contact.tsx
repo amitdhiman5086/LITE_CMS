@@ -59,7 +59,7 @@ export default function Contact({ email, phone, address }: ContactProps) {
         {/* Header */}
         <div className="text-center mb-16">
           <div className="contact-animate opacity-0">
-            <span className="inline-block px-4 py-1.5 rounded-full glass text-xs font-semibold uppercase tracking-wider text-accent-light mb-4">
+            <span className="inline-block px-4 py-1.5 rounded-full glass text-xs font-semibold uppercase tracking-wider text-black mb-4">
               Get In Touch
             </span>
           </div>
